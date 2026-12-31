@@ -1,0 +1,22 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>One in a Billion · 2027</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@1,500;1,700&family=Kalam&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0}html,body{height:100%;overflow:hidden;background:#070a24;color:#fff;font:italic 500 clamp(24px,6vw,42px)/1.3 "Cormorant Garamond",serif}
+#bg{position:fixed;inset:0;background:linear-gradient(#b8e3ff,#d9c8ff 60%,#a68be8);opacity:0;transition:opacity 2s}canvas{position:fixed;inset:0}
+#ui{position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;gap:18px;padding:24px 20px calc(48px + env(safe-area-inset-bottom));text-align:center;pointer-events:none;text-shadow:0 2px 16px #160f3d}
+button{pointer-events:auto;font:inherit;font-size:.7em;border:0;border-radius:99px;padding:12px 30px;background:linear-gradient(120deg,#ffe9a3,#d9c8ff);color:#160f3d;cursor:pointer;box-shadow:0 0 28px #b9a3ff}
+#mute{position:fixed;z-index:5;right:14px;top:calc(14px + env(safe-area-inset-top));padding:8px 14px}
+#load,#flash{position:fixed;inset:0;z-index:9;display:grid;place-content:center;background:#070a24;text-align:center}#flash{z-index:4;background:#fff;opacity:0;pointer-events:none}
+#bar{width:220px;height:5px;background:#ffffff22;margin-top:16px}#bar i{display:block;height:100%;width:0;background:#ffe9a3}
+#env{pointer-events:auto;position:relative;width:min(320px,80vw);aspect-ratio:3/2;margin:auto;perspective:900px;cursor:pointer;animation:f 4s ease-in-out infinite;border:0;background:none;padding:0;border-radius:0}
+@keyframes f{50%{transform:translateY(-14px) rotateY(9deg)}}
+#env i{position:absolute;inset:0;background:#b9a3ff}
+#flap{clip-path:polygon(0 0,100% 0,50% 60%);background:#cdbaff!important;transform-origin:top;z-index:3}
+#front{clip-path:polygon(0 0,50% 55%,100% 0,100% 100%,0 100%);z-index:2;filter:brightness(1.06)}
+#paper{background:#fffaf0!important;inset:8%!important;z-index:1}
+#letter{pointer-events:auto;overflow-y:auto;width:min(640px,100%);max-height:74vh;background:#fffaf0;color:#2d1f5e;text-shadow:none;border-radius:6px;padding:28px 22px;font:18px/1.75 Kalam,cursive;text-align:left;white-space:pre-wrap;transform-origin:top}
+.big{font-size:1.35em;font-weight:700;color:#ffe9a3}
+</style></head><body>
+<div id="bg"></div><div id="ui"></div><div id="flash"></div><button id="mute" hidden>🔊</button>
+<div id="load"><div>Finding one in a billion…<div id="bar"><i></i></div></div></div>
+<script src="lib/three.min.js"></script><script src="lib/gsap.min.js"></script><script src="lib/land.js"></script><script src="letter.js"></script><script src="main.js"></script></body></html>
